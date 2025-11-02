@@ -1,0 +1,5 @@
+{
+  "name": "Turtle Trading Rule Calculator",
+  "description": "An application that calculates a trading plan based on the Turtle Trading rules. It uses Google Finance data via Gemini to calculate ATR, position sizing, entry/exit points, and visualizes the plan.",
+  "requestFramePermissions": []
+}
